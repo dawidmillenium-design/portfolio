@@ -1,0 +1,820 @@
+I cannot directly upload files to GitHub on your behalf because I don't have access to your personal GitHub account or repository. 
+
+However, I can guide you through the easiest way to do it yourself. Since you want all 81 articles to link to your specific URL, I have prepared the final HTML code for you. 
+
+Here are the three easiest ways to get this online, starting with the fastest:
+
+### Option 1: Drag & Drop to GitHub (Fastest)
+
+1. **Copy the code:** I have put the complete, final website code in the block below. Copy all of it.
+2. **Create a local file:** Open a simple text editor (like Notepad on Windows or TextEdit on Mac), paste the code, and save the file as `index.html`.
+3. **Go to GitHub:** Log into your GitHub account.
+4. **Create a new repository:** Click the `+` icon in the top right corner and select **New repository**.
+5. **Name it:** You can name it `VideoCameraHoliday` (or anything you like). Make sure to select **Public**.
+6. **Upload the file:** Scroll down to the "Quick setup" section, click **uploading an existing file**, and drag your `index.html` file into the box. 
+7. **Commit changes:** Click the green **Commit changes** button at the bottom.
+
+### Option 2: Use GitHub Desktop (If you prefer an app)
+
+1. Download and install **GitHub Desktop**.
+2. Log in with your GitHub account.
+3. Click **Add > Create new repository**.
+4. Name it `VideoCameraHoliday`, choose a local path, and click **Create repository**.
+5. Open the folder on your computer and paste the `index.html` file into it.
+6. Go back to GitHub Desktop, write a summary like "Initial commit", and click **Commit to main**.
+7. Click **Push origin** to upload it to GitHub.
+
+### Option 3: Use the GitHub Web Interface (No app needed)
+
+1. Go to GitHub and create a new repository named `VideoCameraHoliday`.
+2. On the next screen, click **creating a new file**.
+3. Name the file `index.html`.
+4. Paste the code I provided below into the box.
+5. Scroll down and click **Commit new file**.
+
+---
+
+### How to Enable GitHub Pages (To make it a live website)
+
+Once your file is uploaded to GitHub, you need to turn on GitHub Pages to make it a live website at your URL:
+
+1. Go to your repository page on GitHub.
+2. Click on the **Settings** tab (the gear icon near the top right of the repo).
+3. On the left sidebar, click on **Pages**.
+4. Under "Build and deployment", look at the **Source** section. 
+5. Click the dropdown that says "None" and select **Deploy from a branch**.
+6. Under the **Branch** section, select `main` (or `master`) and keep the folder as `/(root)`.
+7. Click **Save**.
+
+Wait 1-2 minutes. Refresh the page, and you will see a message at the top saying **"Your site is live at https://[your-username].github.io/VideoCameraHoliday/"**. 
+
+*(Note: If you want the URL to be exactly `https://dawidmillenium-design.github.io/VideoCameraHoliday/` without the repository name at the end, you would need to name the repository `dawidmillenium-design.github.io` and make sure your GitHub username is `dawidmillenium-design`).*
+
+---
+
+### Your Final Code (Copy this entirely and save as `index.html`):
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOLIDAY VIDEO CAMERA — Expert Reviews, Guides & Comparisons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@200;300;400;500;600;700&family=Archivo+Black&family=Barlow+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  :root{
+    --bg:#0a0a0a;
+    --bg-2:#121214;
+    --bg-3:#1a1a1d;
+    --bg-4:#232327;
+    --fg:#f5f5f5;
+    --fg-2:#c8c8c8;
+    --muted:#7a7a7a;
+    --line:#2a2a2d;
+    --orange:#ff5a00;
+    --orange-bright:#ff7a2a;
+    --orange-deep:#cc4700;
+    --silver:#c8cdd2;
+    --silver-deep:#8a9098;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:'Oswald',sans-serif;-webkit-font-smoothing:antialiased}
+  body{
+    background:
+      radial-gradient(ellipse at 20% 0%, rgba(255,90,0,0.08), transparent 50%),
+      radial-gradient(ellipse at 80% 100%, rgba(255,90,0,0.05), transparent 50%),
+      #0a0a0a;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:'';
+    position:fixed;inset:0;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+    opacity:0.05;
+    pointer-events:none;
+    z-index:1000;
+    mix-blend-mode:overlay;
+  }
+  .grid-bg{
+    background-image:
+      linear-gradient(rgba(255,90,0,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,90,0,0.04) 1px, transparent 1px);
+    background-size:60px 60px;
+  }
+  
+  ::selection{background:var(--orange);color:#000}
+  ::-webkit-scrollbar{width:8px;height:8px}
+  ::-webkit-scrollbar-track{background:#0a0a0a}
+  ::-webkit-scrollbar-thumb{background:#2a2a2d}
+  ::-webkit-scrollbar-thumb:hover{background:var(--orange)}
+  
+  .wrap{max-width:1440px;margin:0 auto;padding:0 32px}
+  @media (max-width:768px){.wrap{padding:0 20px}}
+  
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(10,10,10,0.85);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--line);
+    transition:all .3s;
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Archivo Black',sans-serif;
+    font-size:22px;letter-spacing:-0.02em;
+  }
+  .logo-mark{
+    width:32px;height:32px;
+    background:var(--orange);
+    display:flex;align-items:center;justify-content:center;
+    color:#000;font-weight:900;
+    clip-path:polygon(0 0, 100% 0, 100% 70%, 70% 100%, 0 100%);
+  }
+  .nav-links{display:flex;gap:36px;align-items:center}
+  .nav-link{
+    font-family:'Oswald',sans-serif;
+    font-size:13px;font-weight:500;
+    letter-spacing:0.15em;text-transform:uppercase;
+    color:var(--fg-2);
+    position:relative;padding:8px 0;
+    transition:color .25s;
+  }
+  .nav-link:hover{color:var(--orange)}
+  .nav-link::after{
+    content:'';position:absolute;left:0;bottom:0;
+    width:0;height:1px;background:var(--orange);
+    transition:width .3s;
+  }
+  .nav-link:hover::after{width:100%}
+  .nav-cta{
+    background:var(--orange);color:#000;
+    padding:11px 22px;
+    font-family:'Oswald',sans-serif;font-weight:600;
+    font-size:13px;letter-spacing:0.15em;text-transform:uppercase;
+    transition:all .25s;
+    border:none;cursor:pointer;
+  }
+  .nav-cta:hover{background:var(--fg);transform:translateY(-1px)}
+  @media (max-width:900px){.nav-links{display:none}}
+  
+  .hero{
+    min-height:100vh;
+    padding-top:120px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr;
+    gap:48px;
+    align-items:end;
+    min-height:calc(100vh - 120px);
+  }
+  @media (max-width:1024px){.hero-grid{grid-template-columns:1fr;gap:32px}}
+  
+  .hero-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:32px}
+  .hero-eyebrow .dot{
+    width:8px;height:8px;background:var(--orange);
+    border-radius:50%;
+    animation:pulse 2s infinite;
+  }
+  @keyframes pulse{
+    0%,100%{box-shadow:0 0 0 0 rgba(255,90,0,0.7)}
+    50%{box-shadow:0 0 0 12px rgba(255,90,0,0)}
+  }
+  .hero-eyebrow span{font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:var(--fg-2)}
+  
+  .hero-title{
+    font-family:'Anton',sans-serif;
+    font-size:clamp(72px, 13vw, 200px);
+    line-height:0.82;
+    letter-spacing:-0.02em;
+    text-transform:uppercase;
+    margin:0;
+  }
+  .hero-title .line{display:block}
+  .hero-title .outline{-webkit-text-stroke:2px var(--fg);-webkit-text-fill-color:transparent;color:transparent}
+  .hero-title .accent{color:var(--orange)}
+  
+  .hero-desc{
+    max-width:480px;
+    margin-top:36px;
+    font-size:16px;line-height:1.6;
+    color:var(--fg-2);
+    border-left:2px solid var(--orange);
+    padding-left:20px;
+  }
+  
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(6,1fr);
+    gap:1px;
+    background:var(--line);
+    margin-top:48px;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-stat{background:var(--bg);padding:20px 16px}
+  .hero-stat .num{font-family:'Anton',sans-serif;font-size:36px;line-height:1;color:var(--fg)}
+  .hero-stat .num .unit{font-size:18px;color:var(--orange);margin-left:2px}
+  .hero-stat .lbl{font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+  
+  .hero-side{position:relative;height:560px;display:flex;flex-direction:column;gap:16px}
+  .hero-img-wrap{position:relative;flex:1;overflow:hidden;border:1px solid var(--line);background:var(--bg-3)}
+  .hero-img{width:100%;height:100%;background-size:cover;background-position:center;filter:grayscale(100%) contrast(1.15) brightness(0.85)}
+  .hero-img-overlay{position:absolute;inset:0;background:linear-gradient(to top, rgba(0,0,0,0.9), transparent 50%)}
+  .hero-img-meta{position:absolute;left:24px;right:24px;bottom:24px}
+  .hero-img-tag{display:inline-block;font-family:'Archivo Black',sans-serif;font-size:10px;letter-spacing:0.2em;background:var(--orange);color:#000;padding:5px 10px;margin-bottom:14px}
+  .hero-img-title{font-family:'Anton',sans-serif;font-size:28px;line-height:0.95;text-transform:uppercase;margin:0}
+  .hero-img-sub{font-size:13px;color:var(--fg-2);margin-top:8px;letter-spacing:0.05em}
+  
+  section{position:relative}
+  .sec-pad{padding:120px 0}
+  .sec-head{
+    display:flex;justify-content:space-between;align-items:flex-end;
+    margin-bottom:64px;gap:32px;flex-wrap:wrap;
+  }
+  .sec-head-left{flex:1;min-width:300px}
+  .sec-num{
+    font-family:'Archivo Black',sans-serif;
+    font-size:12px;letter-spacing:0.3em;color:var(--orange);
+    margin-bottom:16px;
+    display:flex;align-items:center;gap:12px;
+  }
+  .sec-num::before{content:'';width:32px;height:1px;background:var(--orange)}
+  .sec-title{
+    font-family:'Anton',sans-serif;
+    font-size:clamp(48px,7vw,96px);
+    line-height:0.9;text-transform:uppercase;
+    margin:0;letter-spacing:-0.01em;
+  }
+  .sec-title .accent{color:var(--orange)}
+  .sec-title .outline{-webkit-text-stroke:1.5px var(--fg);-webkit-text-fill-color:transparent}
+  .sec-desc{max-width:420px;font-size:15px;line-height:1.6;color:var(--fg-2)}
+  
+  .filter-bar{
+    display:flex;gap:8px;margin-bottom:48px;flex-wrap:wrap;
+    padding-bottom:24px;border-bottom:1px solid var(--line);
+  }
+  .filter-chip{
+    font-family:'Oswald',sans-serif;font-weight:500;
+    font-size:12px;letter-spacing:0.15em;text-transform:uppercase;
+    padding:10px 18px;
+    border:1px solid var(--line);
+    color:var(--fg-2);
+    background:var(--bg);
+    cursor:pointer;
+    transition:all .25s;
+  }
+  .filter-chip:hover{border-color:var(--orange);color:var(--orange)}
+  .filter-chip.active{background:var(--orange);color:#000;border-color:var(--orange)}
+  .filter-chip .count{font-family:'Archivo Black',sans-serif;margin-left:6px;opacity:0.7;font-size:11px}
+  
+  .article-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  @media (max-width:1024px){.article-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:640px){.article-grid{grid-template-columns:1fr}}
+  
+  .article-card{
+    background:var(--bg);
+    padding:32px 28px;
+    position:relative;
+    overflow:hidden;
+    transition:background .3s;
+    text-decoration:none;color:inherit;
+    display:flex;flex-direction:column;
+    min-height:340px;
+  }
+  .article-card:hover{background:var(--bg-2)}
+  .article-card::before{
+    content:'';position:absolute;top:0;left:0;width:100%;height:3px;
+    background:var(--orange);
+    transform:scaleX(0);transform-origin:left;
+    transition:transform .4s;
+  }
+  .article-card:hover::before{transform:scaleX(1)}
+  .article-card .idx{
+    font-family:'Archivo Black',sans-serif;
+    font-size:48px;line-height:1;
+    color:transparent;
+    -webkit-text-stroke:1px var(--bg-4);
+    position:absolute;top:20px;right:24px;
+  }
+  .article-card:hover .idx{-webkit-text-stroke:1px var(--orange)}
+  .article-card .cat{
+    font-family:'Oswald',sans-serif;font-size:11px;
+    letter-spacing:0.3em;text-transform:uppercase;
+    color:var(--orange);margin-bottom:14px;
+  }
+  .article-card .ttl{
+    font-family:'Anton',sans-serif;
+    font-size:22px;line-height:1.05;text-transform:uppercase;
+    margin-bottom:14px;
+    flex:1;
+  }
+  .article-card .desc{
+    font-size:13px;line-height:1.5;color:var(--muted);
+    margin-bottom:20px;
+  }
+  .article-card .note{
+    font-size:11px;color:var(--silver-deep);font-style:italic;
+    margin-bottom:16px;line-height:1.5;
+    border-left:2px solid var(--bg-4);padding-left:10px;
+  }
+  .article-card:hover .note{border-color:var(--orange)}
+  .article-card .meta{
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);
+    padding-top:14px;margin-top:auto;
+    font-size:11px;letter-spacing:0.1em;text-transform:uppercase;
+    color:var(--silver-deep);
+  }
+  .article-card .meta .read{color:var(--orange);font-weight:600}
+  .article-card .arrow{
+    display:inline-flex;align-items:center;gap:8px;
+    color:var(--orange);font-size:11px;letter-spacing:0.2em;
+    text-transform:uppercase;font-weight:600;
+    margin-top:12px;
+  }
+  
+  .featured-article{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    margin-bottom:48px;
+  }
+  @media (max-width:900px){.featured-article{grid-template-columns:1fr}}
+  
+  .featured-img{
+    background:var(--bg-3);
+    min-height:420px;
+    background-size:cover;background-position:center;
+    filter:grayscale(100%) contrast(1.15) brightness(0.85);
+  }
+  .featured-body{
+    background:var(--bg);
+    padding:48px;
+    display:flex;flex-direction:column;justify-content:center;
+  }
+  @media (max-width:768px){.featured-body{padding:32px}}
+  .featured-cat{
+    display:inline-block;
+    font-family:'Archivo Black',sans-serif;
+    font-size:11px;letter-spacing:0.2em;
+    color:var(--orange);
+    border:1px solid var(--orange);
+    padding:5px 10px;margin-bottom:18px;
+    width:fit-content;
+  }
+  .featured-title{
+    font-family:'Anton',sans-serif;
+    font-size:clamp(28px,3vw,42px);
+    line-height:1;text-transform:uppercase;
+    margin-bottom:16px;
+  }
+  .featured-desc{
+    font-size:14px;line-height:1.6;color:var(--fg-2);
+    margin-bottom:24px;
+  }
+  .featured-meta{
+    display:flex;gap:24px;align-items:center;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+    font-size:11px;letter-spacing:0.2em;text-transform:uppercase;
+    color:var(--silver-deep);
+  }
+  .featured-meta .read{color:var(--orange)}
+  .featured-cta{
+    display:inline-flex;align-items:center;gap:12px;
+    background:var(--orange);color:#000;
+    padding:16px 24px;
+    font-family:'Oswald',sans-serif;font-weight:600;
+    font-size:13px;letter-spacing:0.2em;text-transform:uppercase;
+    width:fit-content;
+    margin-top:24px;
+    transition:all .25s;
+  }
+  .featured-cta:hover{background:var(--fg)}
+  
+  .marquee{
+    overflow:hidden;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    background:var(--bg-2);
+    padding:24px 0;
+  }
+  .marquee-track{
+    display:flex;gap:64px;
+    animation:scroll 30s linear infinite;
+    white-space:nowrap;
+  }
+  @keyframes scroll{
+    0%{transform:translateX(0)}
+    100%{transform:translateX(-50%)}
+  }
+  .marquee-item{
+    font-family:'Anton',sans-serif;
+    font-size:48px;text-transform:uppercase;
+    color:transparent;
+    -webkit-text-stroke:1px var(--silver-deep);
+    display:flex;align-items:center;gap:64px;
+  }
+  .marquee-item .star{color:var(--orange);-webkit-text-stroke:0;font-size:32px}
+  
+  .reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:opacity .8s, transform .8s;
+  }
+  .reveal.in{opacity:1;transform:translateY(0)}
+  
+  footer{
+    background:var(--bg);
+    padding:80px 0 32px;
+    border-top:1px solid var(--line);
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1fr;
+    gap:48px;
+    margin-bottom:64px;
+  }
+  @media (max-width:768px){.footer-grid{grid-template-columns:1fr 1fr;gap:32px}}
+  .footer-about p{font-size:14px;line-height:1.7;color:var(--fg-2);margin-top:16px;max-width:340px}
+  .footer-h{font-family:'Anton',sans-serif;font-size:18px;text-transform:uppercase;margin-bottom:18px}
+  .footer-link{
+    display:block;
+    font-size:13px;color:var(--fg-2);
+    padding:6px 0;
+    transition:color .2s;
+    text-decoration:none;
+  }
+  .footer-link:hover{color:var(--orange)}
+  .footer-bottom{
+    display:flex;justify-content:space-between;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+    font-size:12px;color:var(--muted);
+    letter-spacing:0.1em;
+  }
+  @media (max-width:768px){.footer-bottom{flex-direction:column;gap:12px}}
+  
+  @media (max-width:768px){
+    .sec-pad{padding:72px 0}
+    .hero-stats{grid-template-columns:repeat(3,1fr)}
+    .hero-side{height:auto;min-height:420px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="logo" style="text-decoration:none;color:inherit">
+      <span class="logo-mark">V</span>
+      <span>VIDEOCAM</span>
+    </a>
+    <div class="nav-links">
+      <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="nav-link" style="text-decoration:none">Home</a>
+      <a href="#articles" class="nav-link" style="text-decoration:none">Articles</a>
+      <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="nav-link" style="text-decoration:none">Guides</a>
+      <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="nav-link" style="text-decoration:none">Reviews</a>
+      <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="nav-link" style="text-decoration:none">About</a>
+    </div>
+    <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" style="text-decoration:none">
+      <button class="nav-cta">Subscribe</button>
+    </a>
+  </div>
+</nav>
+
+<header class="hero grid-bg">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-eyebrow reveal">
+        <span class="dot"></span>
+        <span>EST. 2024 · 81 ARTICLES · UPDATED DAILY</span>
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="line">HOLIDAY</span>
+        <span class="line outline">VIDEO</span>
+        <span class="line accent">CAMERA.</span>
+      </h1>
+      <p class="hero-desc reveal">
+        The definitive resource for travel filmmakers and holiday videographers. Expert reviews, in-depth guides, and real-world comparisons — tested in the rain, snow, sand, and streets. Stop guessing. Start filming.
+      </p>
+      
+      <div class="hero-stats reveal">
+        <div class="hero-stat"><div class="num">81</div><div class="lbl">Articles</div></div>
+        <div class="hero-stat"><div class="num">24</div><div class="lbl">Reviews</div></div>
+        <div class="hero-stat"><div class="num">8</div><div class="lbl">Comparisons</div></div>
+        <div class="hero-stat"><div class="num">21</div><div class="lbl">Guides</div></div>
+        <div class="hero-stat"><div class="num">12</div><div class="lbl">Techniques</div></div>
+        <div class="hero-stat"><div class="num">11<span class="unit">+</span></div><div class="lbl">Accessories</div></div>
+      </div>
+    </div>
+    
+    <aside class="hero-side reveal">
+      <div class="hero-img-wrap">
+        <div class="hero-img" style="background-image:url('https://z-cdn-media.chatglm.cn/files/7f12ba0a-11ee-4bea-8063-93d38740d980.jpg?auth_key=1887795995-3d705931affb44e1bbe3de14754d970f-0-cbe18bdad4e54f59dc2cb1c5ba22ec02')"></div>
+        <div class="hero-img-overlay"></div>
+        <div class="hero-img-meta">
+          <span class="hero-img-tag">FEATURED REVIEW</span>
+          <h2 class="hero-img-title">Insta360 X5<br>Field Test</h2>
+          <p class="hero-img-sub">Urban exploration in 360° — 60 days of real-world testing</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <div class="marquee-item">REVIEWS <span class="star">✦</span></div>
+    <div class="marquee-item">GUIDES <span class="star">✦</span></div>
+    <div class="marquee-item">COMPARISONS <span class="star">✦</span></div>
+    <div class="marquee-item">TECHNIQUES <span class="star">✦</span></div>
+    <div class="marquee-item">INTERVIEWS <span class="star">✦</span></div>
+    <div class="marquee-item">ACCESSORIES <span class="star">✦</span></div>
+    <div class="marquee-item">REVIEWS <span class="star">✦</span></div>
+    <div class="marquee-item">GUIDES <span class="star">✦</span></div>
+    <div class="marquee-item">COMPARISONS <span class="star">✦</span></div>
+    <div class="marquee-item">TECHNIQUES <span class="star">✦</span></div>
+    <div class="marquee-item">INTERVIEWS <span class="star">✦</span></div>
+    <div class="marquee-item">ACCESSORIES <span class="star">✦</span></div>
+  </div>
+</div>
+
+<section id="articles" class="sec-pad">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-head-left reveal">
+        <div class="sec-num">01 / LATEST ARTICLES</div>
+        <h2 class="sec-title">
+          EXPLORE<br>
+          <span class="outline">THE</span>
+          <span class="accent">BLOG.</span>
+        </h2>
+      </div>
+      <p class="sec-desc reveal">
+        Real-world testing. No fluff. Every article is the result of hands-on experience across Japan, Vietnam, Thailand, Dubai, and beyond.
+      </p>
+    </div>
+    
+    <div class="filter-bar reveal">
+      <button class="filter-chip active" data-filter="all">All <span class="count">81</span></button>
+      <button class="filter-chip" data-filter="Reviews">Reviews <span class="count">24</span></button>
+      <button class="filter-chip" data-filter="Comparisons">Comparisons <span class="count">8</span></button>
+      <button class="filter-chip" data-filter="Guides">Guides <span class="count">21</span></button>
+      <button class="filter-chip" data-filter="Techniques">Techniques <span class="count">12</span></button>
+      <button class="filter-chip" data-filter="Accessories">Accessories <span class="count">11</span></button>
+      <button class="filter-chip" data-filter="Interviews">Interviews <span class="count">5</span></button>
+    </div>
+
+    <a class="featured-article reveal" href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" style="text-decoration:none;color:inherit">
+      <div class="featured-img" style="background-image:url('https://z-cdn-media.chatglm.cn/files/7dc86ede-02d0-4aec-9adc-725e19033183.jpg?auth_key=1887795995-559b80aecb574ccb892f772205bcb436-0-d304c9a90df28cb0d6f73b75d98f642b')"></div>
+      <div class="featured-body">
+        <span class="featured-cat">FEATURED · 10 MIN READ</span>
+        <h3 class="featured-title">Best Holiday Video Cameras 2026: Top 10 Picks for Every Budget</h3>
+        <p class="featured-desc">
+          Stop overthinking your holiday camera purchase. This 7-step guide helps you find the perfect travel camera in 10 minutes — based on 3 years of real-world testing.
+        </p>
+        <div class="featured-meta">
+          <span>01 · Reviews</span>
+          <span>25 August 2026</span>
+          <span class="read">2 min read</span>
+        </div>
+        <span class="featured-cta">Read Article <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </a>
+    
+    <div class="article-grid" id="article-grid">
+      <!-- Articles injected here -->
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="logo" style="text-decoration:none;color:inherit">
+          <span class="logo-mark">V</span>
+          <span>VIDEOCAM</span>
+        </a>
+        <p>
+          The definitive resource for holiday video cameras. Reviews, guides, and real-world comparisons — tested across deserts, oceans, cities, and snow.
+        </p>
+      </div>
+      <div>
+        <div class="footer-h">Topics</div>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Reviews</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Guides</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Comparisons</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Techniques</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Accessories</a>
+      </div>
+      <div>
+        <div class="footer-h">Site</div>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">About</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Latest</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Archive</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Privacy</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Contact</a>
+      </div>
+      <div>
+        <div class="footer-h">Follow</div>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">YouTube</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Instagram</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">RSS Feed</a>
+        <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" class="footer-link">Newsletter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Holiday Video Camera · All Rights Reserved</div>
+      <div>SHOT ON LOCATION · TESTED IN REALITY</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const articleData = [
+  {n:"02", cat:"Guides", date:"25 August 2026", title:"How to Choose a Holiday Video Camera: 7-Step Guide 2026", desc:"Stop overthinking your holiday camera purchase. This 7-step guide helps you find the perfect travel camera in 10 minutes — based on 3 years…", read:"10 min", note:""},
+  {n:"03", cat:"Guides", date:"25 August 2026", title:"How to Choose a Holiday Video Camera: 7-Step Guide", desc:"", read:"3 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"04", cat:"Reviews", date:"25 August 2026", title:"The Ultimate Holiday Video Camera Guide 2026: Best Travel Cameras, Accessories & Filming Tips", desc:"", read:"2 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"05", cat:"Interviews", date:"24 August 2026", title:"Tokyo Traveler Interview: How the Insta360 X5 Handles the Fastest City on Earth", desc:"We sat down with Kenji, a travel filmmaker in Tokyo, to discuss the Insta360 X5, 8K quality, and the reality of uploading to the cloud on…", read:"3 min", note:""},
+  {n:"06", cat:"Guides", date:"23 August 2026", title:"Best Video Camera for Holidays 2026: Complete Buying Guide", desc:"", read:"8 min", note:""},
+  {n:"07", cat:"Reviews", date:"23 August 2026", title:"GoPro Hero 13 Review: Worth the Upgrade from Hero 12?", desc:"", read:"2 min", note:""},
+  {n:"08", cat:"Reviews", date:"22 August 2026", title:"Insta360 X5 Review: Is This the Ultimate 360° Travel Camera for 2026?", desc:"We took the Insta360 X5 into the mountains and the ocean to see if it's the ultimate 360° travel camera. Full review, specs, tips, and…", read:"5 min", note:""},
+  {n:"09", cat:"Comparisons", date:"22 August 2026", title:"Insta360 X5 vs GoPro Hero 13: The Ultimate Travel Shootout", desc:"Which is better for travel in 2026: the 360-degree Insta360 X5 or the GoPro Hero 13? We compare video quality, stabilization, and use cases.", read:"3 min", note:""},
+  {n:"10", cat:"Reviews", date:"21 August 2026", title:"DJI Osmo Pocket 3 Review 2026: Pocket-Sized Cinematic Power", desc:"DJI Osmo Pocket 3 review after 60 days of real travel testing across Japan, Vietnam, and Thailand. 3-axis gimbal, 4K120, 1-inch sensor — is…", read:"12 min", note:""},
+  {n:"11", cat:"Interviews", date:"21 August 2026", title:"Dubai Traveler Interview: X5 Performance in Desert Heat and Luxury Hotels", desc:"Ahmed discusses using the Insta360 X5 in the scorching Dubai desert, surviving sand, and finally getting fast upload speeds in luxury hotel…", read:"2 min", note:""},
+  {n:"12", cat:"Reviews", date:"21 August 2026", title:"DJI Osmo Pocket 3 Review: Pocket-Sized Cinematic Power", desc:"", read:"3 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"13", cat:"Guides", date:"20 August 2026", title:"Insta360 X5 for Skiing: The Ultimate Snow Camera Setup", desc:"How to use the Insta360 X5 for skiing and snowboarding, including helmet mounts, invisible stick tricks, and cold weather battery tips.", read:"2 min", note:""},
+  {n:"14", cat:"Comparisons", date:"20 August 2026", title:"iPhone 16 Pro vs Dedicated Video Camera: Travel Shootout 2026", desc:"iPhone 16 Pro vs dedicated video camera for travel. Real-world comparison of video quality, stabilization, battery, durability, and value.…", read:"16 min", note:""},
+  {n:"15", cat:"Comparisons", date:"20 August 2026", title:"iPhone 16 Pro vs Dedicated Holiday Camera: Which Shoots Better Travel Video?", desc:"", read:"8 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"16", cat:"Reviews", date:"19 August 2026", title:"2026 08 24 Best Hybrid Travel Camera 2026", desc:"", read:"1 min", note:""},
+  {n:"17", cat:"Reviews", date:"19 August 2026", title:"Insta360 X4 Review 2026: Is 8K 360° Worth It for Holidays?", desc:"Insta360 X4 review after real-world testing in Bali, Bangkok, and Tokyo. 8K 360° video quality, reframing workflow, travel features, and…", read:"7 min", note:""},
+  {n:"18", cat:"Reviews", date:"19 August 2026", title:"Insta360 X4 Review: Is 8K 360° Worth It for Holidays?", desc:"", read:"3 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"19", cat:"Interviews", date:"18 August 2026", title:"New York Traveler: The X5 and the Reality of Uploading 8K on NYC Hotel Wi-Fi", desc:"Marcus, a New York content creator, discusses the Insta360 X5's invisible stick, filming in huge crowds, and the frustrating 5 Mbps hotel…", read:"2 min", note:""},
+  {n:"20", cat:"Guides", date:"18 August 2026", title:"Underwater Video Camera Buying Guide for Snorkeling & Diving 2026", desc:"Complete underwater video camera buying guide for snorkeling and diving in 2026. Best cameras, housings, filters, and tips for capturing…", read:"14 min", note:""},
+  {n:"21", cat:"Guides", date:"17 August 2026", title:"Insta360 X5 for Hiking: Capture the Mountains in 360", desc:"Is the Insta360 X5 the ultimate hiking camera? We test it on steep trails, mountains, and waterfalls. See how it packs and performs.", read:"2 min", note:""},
+  {n:"22", cat:"Reviews", date:"17 August 2026", title:"Sony ZV-1 II Review 2026: Best Vlogging Camera for Travel?", desc:"Sony ZV-1 II review after 90 days of real-world travel testing in Thailand, Bali, and Vietnam. 4K video quality, autofocus, battery life,…", read:"7 min", note:""},
+  {n:"23", cat:"Reviews", date:"17 August 2026", title:"Sony ZV-1 II Review: Best Vlogging Camera for Travel?", desc:"", read:"3 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"24", cat:"Reviews", date:"16 August 2026", title:"Why Every Traveler Needs a 360° Camera in 2026", desc:"", read:"2 min", note:""},
+  {n:"25", cat:"Reviews", date:"15 August 2026", title:"Best Camera for Beach Holidays 2026: Waterproof & Sand-Proof Picks", desc:"Best waterproof cameras for beach holidays 2026 — tested in Thailand, Maldives, and Bali. GoPro Hero 13, DJI Action 5 Pro, Olympus TG-7…", read:"14 min", note:""},
+  {n:"26", cat:"Guides", date:"15 August 2026", title:"Insta360 X5 for City Breaks: Urban Exploration in 360", desc:"How to use the Insta360 X5 to capture stunning city skylines, museums, and street scenes. Perfect for urban travelers.", read:"2 min", note:""},
+  {n:"27", cat:"Reviews", date:"15 August 2026", title:"Best Camera for Beach Holidays: Waterproof & Sand-Proof Picks", desc:"", read:"3 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"28", cat:"Interviews", date:"14 August 2026", title:"Paris Traveler Interview: The X5 in Museums, Cafes, and Slow Networks", desc:"Elena, an American expat in Paris, shares how she uses the Insta360 X5 to film elegant cafes and museums, and the frustrating reality of…", read:"2 min", note:""},
+  {n:"29", cat:"Reviews", date:"14 August 2026", title:"Top 5 Compact Cameras for City Breaks and Urban Travel 2026", desc:"The best compact cameras for city breaks and urban travel in 2026. Pocket-sized powerhouses for street photography, architecture, and…", read:"12 min", note:""},
+  {n:"30", cat:"Guides", date:"13 August 2026", title:"Best Budget Holiday Camera Under $500 in 2026", desc:"5 expert-tested budget holiday cameras under $500 that shoot 4K video. Real-world testing results for Canon, DJI, Insta360, Sony, and…", read:"7 min", note:""},
+  {n:"31", cat:"Comparisons", date:"13 August 2026", title:"GoPro vs DJI for Travel: Which Action Camera Wins in 2026?", desc:"", read:"3 min", note:""},
+  {n:"32", cat:"Guides", date:"13 August 2026", title:"Best Budget Holiday Camera Under $500 in 2026", desc:"", read:"3 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"33", cat:"Comparisons", date:"13 August 2026", title:"DJI Action 5 Pro vs GoPro Hero 13: Ultimate Travel Shootout", desc:"", read:"2 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"34", cat:"Comparisons", date:"12 August 2026", title:"Canon PowerShot V10 vs Sony ZV-1 II: Budget Vlog Battle", desc:"", read:"8 min", note:""},
+  {n:"35", cat:"Guides", date:"12 August 2026", title:"Insta360 X5 for Solo Travel: The Invisible Drone Effect", desc:"How the Insta360 X5's invisible selfie stick is a game-changer for solo travel vloggers. No more asking strangers to film you!", read:"2 min", note:""},
+  {n:"36", cat:"Interviews", date:"11 August 2026", title:"London Traveler Interview: Why the Insta360 X5 is the Ultimate Rain Camera", desc:"A UK traveler reveals how the Insta360 X5 performs in unpredictable London weather, and the secret to uploading videos on slow cafe Wi-Fi.", read:"2 min", note:""},
+  {n:"37", cat:"Guides", date:"10 August 2026", title:"Insta360 X5 Underwater: Snorkeling and Diving Guide", desc:"Unlock the magic of the Insta360 X5 underwater. Is it good for snorkeling? How deep can it go? Color correction tips and diving accessories.", read:"2 min", note:""},
+  {n:"38", cat:"Reviews", date:"9 August 2026", title:"Best Cameras for Desert Travel: Heat and Sand Protection", desc:"", read:"2 min", note:""},
+  {n:"39", cat:"Accessories", date:"8 August 2026", title:"How to Choose the Right Memory Card for 4K Holiday Videos", desc:"Don't let a slow SD card ruin your 4K holiday footage. Learn which memory card speed, capacity, and brand to buy for action cameras,…", read:"10 min", note:""},
+  {n:"40", cat:"Guides", date:"8 August 2026", title:"How to Film in the Rain: Protecting Your Travel Camera", desc:"", read:"2 min", note:""},
+  {n:"41", cat:"Accessories", date:"8 August 2026", title:"Best Memory Card for 4K Holiday Video: SD Card Guide 2026", desc:"", read:"7 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"42", cat:"Techniques", date:"7 August 2026", title:"Color Grading Travel Videos: From Flat to Cinematic", desc:"", read:"3 min", note:""},
+  {n:"43", cat:"Reviews", date:"6 August 2026", title:"2026 08 24 Best Drone Travel Videography 2026", desc:"", read:"2 min", note:""},
+  {n:"44", cat:"Guides", date:"5 August 2026", title:"2026 08 24 How To Backup Travel Photos Videos Road", desc:"", read:"1 min", note:""},
+  {n:"45", cat:"Techniques", date:"4 August 2026", title:"2026 11 11 How To Edit Insta360 X5 Footage", desc:"", read:"2 min", note:""},
+  {n:"46", cat:"Techniques", date:"4 August 2026", title:"How to Stabilize Holiday Videos Without a Gimbal", desc:"Learn how to shoot stable holiday video without a gimbal. Body techniques, camera settings, editing tricks, and free tools for smooth…", read:"12 min", note:""},
+  {n:"47", cat:"Reviews", date:"3 August 2026", title:"The Best Compact Cameras for City Breaks & Urban Travel (2026)", desc:"", read:"2 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"48", cat:"Guides", date:"2 August 2026", title:"How to Post Travel Videos on YouTube While Traveling (2026 Guide)", desc:"", read:"2 min", note:""},
+  {n:"49", cat:"Guides", date:"2 August 2026", title:"How to Start a Travel Vlog on YouTube: Complete Beginner's Guide", desc:"", read:"2 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"50", cat:"Techniques", date:"1 August 2026", title:"2026 08 24 Edit Travel Videos Phone Tablet", desc:"", read:"2 min", note:""},
+  {n:"51", cat:"Reviews", date:"1 August 2026", title:"Best Camera for Hiking Holidays: Lightweight 4K Options Tested on Trails", desc:"", read:"10 min", note:""},
+  {n:"52", cat:"Techniques", date:"1 August 2026", title:"Best Video Editing Apps for Holiday Footage: Mobile & Desktop Picks", desc:"", read:"2 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"53", cat:"Accessories", date:"31 July 2026", title:"The Best Microphones for Travel Vlogging (2026 Guide)", desc:"", read:"2 min", note:""},
+  {n:"54", cat:"Accessories", date:"31 July 2026", title:"Best Microphone for Holiday Vlogging: Top Audio Picks 2026", desc:"", read:"2 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"55", cat:"Guides", date:"30 July 2026", title:"2026 08 24 Travel Vlogging Kit Beginners", desc:"", read:"1 min", note:""},
+  {n:"56", cat:"Techniques", date:"29 July 2026", title:"Sunset and Golden Hour Video Tips: Capture Stunning Holiday Footage", desc:"Master sunset and golden hour videography with these pro tips. Learn camera settings, composition, and editing techniques for breathtaking…", read:"2 min", note:""},
+  {n:"57", cat:"Guides", date:"28 July 2026", title:"Solo Travel Vlogging: How to Film Yourself Without Help", desc:"", read:"2 min", note:""},
+  {n:"58", cat:"Accessories", date:"27 July 2026", title:"2026 08 24 Best Waterproof Camera Bags Travel", desc:"", read:"1 min", note:""},
+  {n:"59", cat:"Techniques", date:"27 July 2026", title:"2026 08 24 Cinematic Travel Videos Budget", desc:"", read:"2 min", note:""},
+  {n:"60", cat:"Accessories", date:"27 July 2026", title:"Best Camera Bags for Travel in 2026: Protect Your Gear", desc:"", read:"2 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"61", cat:"Comparisons", date:"26 July 2026", title:"GoPro Hero 13 vs DJI Osmo Action 5: Which is Better for Travel?", desc:"GoPro Hero 13 vs DJI Osmo Action 5 Pro head-to-head comparison for travel. Video quality, stabilization, battery life, waterproofing, and…", read:"15 min", note:""},
+  {n:"62", cat:"Guides", date:"26 July 2026", title:"How to Film Water Sports on Holiday: Pro Tips for Epic Footage", desc:"Master water sports videography with these pro tips. From surfing to jet skiing, learn camera settings, angles, and gear for breathtaking…", read:"2 min", note:""},
+  {n:"63", cat:"Accessories", date:"26 July 2026", title:"The Best Accessories for Insta360 X5 (2026 Guide)", desc:"The ultimate gear checklist for the Insta360 X5. From invisible selfie sticks to extra batteries and protective cases.", read:"2 min", note:""},
+  {n:"64", cat:"Comparisons", date:"26 July 2026", title:"GoPro Hero 13 vs DJI Action 5 Pro: Which Action Cam Wins?", desc:"", read:"6 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"65", cat:"Techniques", date:"25 July 2026", title:"2026 08 24 Travel Video Lighting Guide", desc:"", read:"1 min", note:""},
+  {n:"66", cat:"Accessories", date:"25 July 2026", title:"How to Store Camera Gear When Traveling (Airport Security & Humidity)", desc:"", read:"2 min", note:""},
+  {n:"67", cat:"Guides", date:"24 July 2026", title:"2026 08 24 Best Travel Camera Insurance", desc:"", read:"1 min", note:""},
+  {n:"68", cat:"Techniques", date:"23 July 2026", title:"Travel Vlog SEO: Titles, Tags, and Thumbnails That Get Views", desc:"", read:"3 min", note:""},
+  {n:"69", cat:"Accessories", date:"22 July 2026", title:"Essential Camera Accessories Every Holiday Videographer Needs 2026", desc:"The must-have camera accessories for holiday video in 2026. Tripods, gimbals, microphones, filters, batteries, and storage — everything you…", read:"15 min", note:""},
+  {n:"70", cat:"Accessories", date:"22 July 2026", title:"Holiday Camera Accessories: 15 Must-Have Items for Travel Filming", desc:"", read:"9 min", note:"Consolidated quick edition — the definitive version is recommended."},
+  {n:"71", cat:"Techniques", date:"18 July 2026", title:"The 24fps vs. 120fps Holiday Edit: Syncing Camera Timebases with AI Music", desc:"Master the technical workflow of matching 120fps slow-motion holiday footage to AI-generated music beat-grids and calculating shutter…", read:"3 min", note:""},
+  {n:"72", cat:"Reviews", date:"14 July 2026", title:"Best Waterproof Video Cameras for Beach Holidays 2026", desc:"Discover the best waterproof video cameras for beach holidays in 2026. Top picks for snorkeling, surfing, and sand-proof recording. Expert…", read:"12 min", note:""},
+  {n:"73", cat:"Techniques", date:"12 July 2026", title:"Wind-Blown Beach Audio Recovery & AI Sync for Holiday Cameras", desc:"Discover how to fix wind-blown beach audio, match 24fps/120fps frame rates to AI beat-grids, and prevent thermal throttling on holiday…", read:"3 min", note:""},
+  {n:"74", cat:"Reviews", date:"8 July 2026", title:"Best Camera for Ski Holidays: Cold-Weather 4K Picks", desc:"", read:"7 min", note:""},
+  {n:"75", cat:"Reviews", date:"5 July 2026", title:"Capture Memories: Best Video Camera for Family Holiday Fun", desc:"Capture unforgettable moments with our top picks for the best video camera for family holiday fun. Discover the perfect camera for your…", read:"16 min", note:""},
+  {n:"76", cat:"Reviews", date:"2 July 2026", title:"Best Drone for Holiday Travel: Legal, Portable & Stunning 4K Picks", desc:"", read:"8 min", note:""},
+  {n:"77", cat:"Accessories", date:"28 June 2026", title:"Must-Have Video Cameras Holiday Gear for Travelers", desc:"Planning your next adventure? Check out our guide on the best video cameras holiday gear to capture every moment beautifully and…", read:"9 min", note:""},
+  {n:"78", cat:"Guides", date:"25 June 2026", title:"The Ultimate Holiday Video Camera Setup Guide", desc:"Discover the ultimate holiday video camera setup, combining hardware durability, thermal stress planning, audio recovery, and AI-driven…", read:"3 min", note:""},
+  {n:"79", cat:"Techniques", date:"20 June 2026", title:"How to Film Better Holiday Videos: 12 Pro Tips from a Travel Vlogger", desc:"", read:"8 min", note:""},
+  {n:"80", cat:"Reviews", date:"15 June 2026", title:"Capture Memories: Best Camera for Holiday Videos", desc:"Capture your holiday memories perfectly! Discover the best camera for holiday videos with our expert tips and reviews in our latest blog…", read:"26 min", note:""},
+  {n:"81", cat:"Guides", date:"10 June 2026", title:"Holiday 2 Video Camera: Your Ultimate Buying Guide", desc:"", read:"2 min", note:""}
+];
+
+const grid = document.getElementById('article-grid');
+const BASE_URL = 'https://dawidmillenium-design.github.io/VideoCameraHoliday/';
+
+function renderArticles(filter='all'){
+  const list = filter === 'all' ? articleData : articleData.filter(a => a.cat === filter);
+  grid.innerHTML = list.map(a => `
+    <a href="${BASE_URL}" class="article-card reveal in" style="text-decoration:none;color:inherit">
+      <div class="idx">${a.n}</div>
+      <div class="cat">${a.cat}</div>
+      <h3 class="ttl">${a.title}</h3>
+      ${a.desc ? `<p class="desc">${a.desc}</p>` : ''}
+      ${a.note ? `<div class="note">↳ ${a.note}</div>` : ''}
+      <div class="meta">
+        <span>${a.date}</span>
+        <span class="read">${a.read}</span>
+      </div>
+      <div class="arrow">Read Article →</div>
+    </a>
+  `).join('');
+}
+renderArticles();
+
+document.querySelectorAll('.filter-chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+    renderArticles(chip.dataset.filter);
+  });
+});
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -80px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+const nav = document.querySelector('.nav');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 60) {
+    nav.style.background = 'rgba(10,10,10,0.95)';
+    nav.style.borderBottomColor = '#ff5a00';
+  } else {
+    nav.style.background = 'rgba(10,10,10,0.85)';
+    nav.style.borderBottomColor = '#2a2a2d';
+  }
+});
+
+const statNums = document.querySelectorAll('.hero-stat .num');
+const statIO = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const el = e.target;
+      const text = el.textContent;
+      const match = text.match(/(\d[\d,]*)/);
+      if (match) {
+        const target = parseInt(match[1].replace(/,/g,''));
+        const suffix = text.substring(match.index + match[1].length);
+        const prefix = text.substring(0, match.index);
+        let cur = 0;
+        const step = Math.max(1, target / 40);
+        const tick = () => {
+          cur += step;
+          if (cur >= target) {
+            el.textContent = prefix + target.toLocaleString() + suffix;
+          } else {
+            el.textContent = prefix + Math.floor(cur).toLocaleString() + suffix;
+            requestAnimationFrame(tick);
+          }
+        };
+        tick();
+      }
+      statIO.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+statNums.forEach(n => statIO.observe(n));
+</script>
+
+</body>
+</html>
+```
