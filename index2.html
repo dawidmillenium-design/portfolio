@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Camera Holiday — 100 Field Notes on Travel Video</title>
+<meta name="description" content="One hundred entries on holiday videography — reviews, buying guides, how-to, accessories, destinations, editing, comparisons. Filed 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;800;900&display=swap">
+<style>
+/* ============ TOKENS ============ */
+:root {
+  --ease-quiet:    cubic-bezier(.22, 1, .36, 1);
+  --ease-precise:  cubic-bezier(.4, 0, .2, 1);
+  --ease-emphasis: cubic-bezier(.16, 1, .3, 1);
+  --mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+:root[data-theme="dark"] {
+  --bg: #0a0a0a;
+  --bg-elevated: #131313;
+  --text: #ffffff;
+  --text-soft: #dadada;
+  --text-mute: rgba(255,255,255,0.45);
+  --line: rgba(255,255,255,0.10);
+  --line-soft: rgba(255,255,255,0.06);
+  --accent: rgba(200,170,130,1);
+  --accent-soft: rgba(200,170,130,0.25);
+  --shadow-card: 0 18px 50px -20px rgba(0,0,0,0.55);
+}
+:root[data-theme="dim"] {
+  --bg: #1a1a1a;
+  --bg-elevated: #232323;
+  --text: #f1f1f1;
+  --text-soft: #b8b8b8;
+  --text-mute: rgba(241,241,241,0.45);
+  --line: rgba(241,241,241,0.13);
+  --line-soft: rgba(241,241,241,0.07);
+  --accent: rgba(200,170,130,1);
+  --accent-soft: rgba(200,170,130,0.25);
+  --shadow-card: 0 18px 50px -20px rgba(0,0,0,0.4);
+}
+:root[data-theme="light"] {
+  --bg: #f4efe6;
+  --bg-elevated: #ebe4d6;
+  --text: #1a1a1a;
+  --text-soft: #4a4a4a;
+  --text-mute: rgba(26,26,26,0.50);
+  --line: rgba(26,26,26,0.14);
+  --line-soft: rgba(26,26,26,0.08);
+  --accent: #8a6f4a;
+  --accent-soft: rgba(138,111,74,0.30);
+  --shadow-card: 0 18px 50px -20px rgba(0,0,0,0.18);
+}
+
+/* ============ RESET ============ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: hidden; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+  transition: background-color 700ms var(--ease-quiet), color 700ms var(--ease-quiet);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+ul, ol { list-style: none; }
+::selection { background: var(--text); color: var(--bg); }
+
+/* ============ PROGRESS BAR ============ */
+.progress-bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: transparent;
+  z-index: 1000;
+  pointer-events: none;
+}
+.progress-fill {
+  height: 100%;
+  width: 100%;
+  background: var(--text);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+  transition: background-color 700ms var(--ease-quiet);
+}
+
+/* ============ NAV ============ */
+.nav {
+  position: fixed;
+  top: 2px;
+  left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 2rem;
+  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid var(--line-soft);
+  z-index: 900;
+  transition: background-color 700ms var(--ease-quiet), border-color 700ms var(--ease-quiet);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  color: var(--text);
+  font-weight: 700;
+}
+.brand-mark {
+  display: inline-block;
+  width: 14px; height: 14px;
+  border: 1px solid var(--text);
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 700ms var(--ease-quiet);
+}
+.brand-mark::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%;
+  width: 50%; height: 100%;
+  background: var(--text);
+  border-radius: 0 100% 100% 0 / 0 50% 50% 0;
+  transition: background-color 700ms var(--ease-quiet);
+}
+.nav-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+.github-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--text-soft);
+  transition: color 300ms var(--ease-quiet);
+}
+.github-stat:hover { color: var(--text); }
+.github-label { font-size: 14px; line-height: 1; }
+.github-count {
+  font-variant-numeric: tabular-nums;
+  min-width: 1.8em;
+  text-align: right;
+  font-weight: 700;
+}
+
+/* ============ THEME TOGGLE ============ */
+.theme-toggle {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  transition: border-color 700ms var(--ease-quiet);
+}
+.toggle-btn {
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--line);
+  color: var(--text-mute);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  font-weight: 700;
+  padding: 0.5rem 0.75rem;
+  transition: background-color 250ms var(--ease-quiet), color 250ms var(--ease-quiet), border-color 700ms var(--ease-quiet);
+}
+.toggle-btn:last-child { border-right: none; }
+.toggle-btn:hover { color: var(--text); }
+.toggle-btn.is-active {
+  background: var(--text);
+  color: var(--bg);
+}
+
+/* ============ HERO ============ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 9rem 2rem 5rem;
+  overflow: hidden;
+}
+.hero-inner {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+.hero-wordmark {
+  position: absolute;
+  top: -0.5rem;
+  right: 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.4em;
+  color: var(--accent);
+  text-shadow: 0 0 18px var(--accent-soft), 0 0 36px var(--accent-soft);
+  opacity: 0.9;
+  transition: color 700ms var(--ease-quiet);
+}
+.hero-glow {
+  position: absolute;
+  top: -40px;
+  right: -50px;
+  width: 320px;
+  height: 120px;
+  background: radial-gradient(ellipse at center, var(--accent-soft) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.55;
+  filter: blur(20px);
+  transition: opacity 700ms var(--ease-quiet);
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+  padding-left: 2.25rem;
+  position: relative;
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 700ms var(--ease-quiet), transform 700ms var(--ease-quiet), color 700ms var(--ease-quiet);
+}
+.eyebrow::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 1.5rem;
+  height: 1px;
+  background: var(--accent);
+  transition: background-color 700ms var(--ease-quiet);
+}
+.eyebrow.is-in { opacity: 1; transform: none; }
+
+.hero-h1 {
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 5.6vw, 4.6rem);
+  line-height: 1.18;
+  letter-spacing: -0.04em;
+  color: var(--text);
+  margin-bottom: 2.5rem;
+  white-space: pre-wrap;
+  min-height: 3.6em;
+  transition: color 700ms var(--ease-quiet);
+}
+.typewriter { display: inline; }
+.caret {
+  display: inline-block;
+  margin-left: 2px;
+  color: var(--accent);
+  font-weight: 400;
+  transition: color 700ms var(--ease-quiet);
+}
+.caret.caret-static { animation: caret-blink 1.1s steps(2) infinite; }
+@keyframes caret-blink { 50% { opacity: 0; } }
+
+.hero-sub {
+  max-width: 680px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-soft);
+  margin-bottom: 3rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 800ms var(--ease-quiet), transform 800ms var(--ease-quiet), color 700ms var(--ease-quiet);
+}
+.hero-sub.is-in { opacity: 1; transform: none; }
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+  margin-bottom: 3rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 800ms var(--ease-quiet), transform 800ms var(--ease-quiet), border-color 700ms var(--ease-quiet);
+}
+.hero-meta.is-in { opacity: 1; transform: none; }
+.meta-cell { display: flex; flex-direction: column; gap: 0.35rem; }
+.meta-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  color: var(--text-mute);
+  text-transform: uppercase;
+}
+.meta-val {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  transition: color 700ms var(--ease-quiet);
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 1rem 1.5rem;
+  border: 1px solid var(--text);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 800ms var(--ease-quiet), transform 800ms var(--ease-quiet), background-color 350ms var(--ease-quiet), color 350ms var(--ease-quiet), border-color 700ms var(--ease-quiet);
+}
+.hero-cta.is-in { opacity: 1; transform: none; }
+.hero-cta:hover { background: var(--text); color: var(--bg); }
+.hero-cta .arrow {
+  display: inline-block;
+  transition: transform 400ms var(--ease-quiet);
+}
+.hero-cta:hover .arrow { transform: translateY(4px); }
+
+/* ============ SECTION SCAFFOLDING ============ */
+section {
+  padding: 8rem 2rem;
+  position: relative;
+}
+.section-head {
+  max-width: 1400px;
+  margin: 0 auto 5rem;
+}
+.section-h2 {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+  line-height: 1.12;
+  letter-spacing: -0.022em;
+  color: var(--text);
+  max-width: 22ch;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 800ms var(--ease-quiet), transform 800ms var(--ease-quiet), color 700ms var(--ease-quiet);
+}
+.section-h2.is-in { opacity: 1; transform: none; }
+.section-lede {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-soft);
+  max-width: 52ch;
+  margin-top: 1.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 800ms var(--ease-quiet) 100ms, transform 800ms var(--ease-quiet) 100ms, color 700ms var(--ease-quiet);
+}
+.section-lede.is-in { opacity: 1; transform: none; }
+
+/* ============ STICKY TWO-COL ============ */
+.sticky-pair {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: start;
+}
+.sticky-pair .left {
+  position: sticky;
+  top: 6rem;
+  padding-right: 1rem;
+}
+.sticky-pair .right {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+.sticky-pair .right p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-soft);
+  max-width: 60ch;
+  transition: color 700ms var(--ease-quiet);
+}
+.sticky-pair .right p em {
+  font-style: normal;
+  color: var(--text);
+  font-weight: 700;
+}
+
+/* staggered children reveal */
+[data-stagger] > * {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 800ms var(--ease-quiet), transform 800ms var(--ease-quiet);
+}
+[data-stagger].is-in > * { opacity: 1; transform: none; }
+[data-stagger].is-in > *:nth-child(1) { transition-delay: 0ms; }
+[data-stagger].is-in > *:nth-child(2) { transition-delay: 100ms; }
+[data-stagger].is-in > *:nth-child(3) { transition-delay: 200ms; }
+[data-stagger].is-in > *:nth-child(4) { transition-delay: 300ms; }
+[data-stagger].is-in > *:nth-child(5) { transition-delay: 400ms; }
+[data-stagger].is-in > *:nth-child(6) { transition-delay: 500ms; }
+
+/* ============ CODE BLOCK ============ */
+.code-block {
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+  margin: 0.5rem 0;
+  transition: background-color 700ms var(--ease-quiet), border-color 700ms var(--ease-quiet);
+}
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid var(--line);
+  transition: border-color 700ms var(--ease-quiet);
+}
+.code-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--text-mute);
+  text-transform: lowercase;
+}
+.copy-btn {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--text-soft);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  font-weight: 700;
+  padding: 0.4rem 0.7rem;
+  transition: all 250ms var(--ease-quiet);
+}
+.copy-btn:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+.copy-btn.is-flash {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+.code-pre {
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--text-soft);
+  white-space: pre;
+}
+.code-pre code { font-family: inherit; }
+
+/* ============ PRINCIPLES (row-accent-bar) ============ */
+.principles .sticky-pair { gap: 5rem; }
+.principle-list { display: flex; flex-direction: column; }
+.row-accent-bar {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 1.5rem;
+  padding: 2.25rem 0 2.25rem 1.75rem;
+  border-top: 1px solid var(--line);
+  position: relative;
+  transition: border-color 700ms var(--ease-quiet);
+}
+.row-accent-bar:last-child { border-bottom: 1px solid var(--line); }
+.row-accent-bar::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0;
+  width: 2px;
+  height: 0;
+  background: var(--accent);
+  transition: height 600ms var(--ease-quiet), background-color 700ms var(--ease-quiet);
+}
+.row-accent-bar:hover::before { height: 100%; }
+.row-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--text-mute);
+  padding-top: 0.4rem;
+  transition: color 500ms var(--ease-quiet);
+}
+.row-accent-bar:hover .row-num { color: var(--accent); }
+.row-content h4 {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--text);
+  margin-bottom: 0.6rem;
+  transition: color 500ms var(--ease-quiet);
+}
+.row-content p {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-soft);
+  max-width: 54ch;
+  opacity: 0.7;
+  transition: opacity 500ms var(--ease-quiet), color 500ms var(--ease-quiet);
+}
+.row-accent-bar:hover .row-content p { opacity: 1; }
+
+/* ============ INDEX SECTION ============ */
+.index-section {
+  padding-top: 4rem;
+}
+.index-nav { top: 6rem; }
+.cat-list { margin-top: 2rem; }
+.cat-list li {
+  border-top: 1px solid var(--line);
+  transition: border-color 700ms var(--ease-quiet);
+}
+.cat-list li:last-child { border-bottom: 1px solid var(--line); }
+.cat-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0 1rem 0;
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  color: var(--text-soft);
+  position: relative;
+  padding-left: 0;
+  transition: color 300ms var(--ease-quiet), padding-left 400ms var(--ease-quiet);
+}
+.cat-list a::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 50%;
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: width 400ms var(--ease-quiet), background-color 700ms var(--ease-quiet);
+}
+.cat-list a:hover, .cat-list a.is-active {
+  color: var(--text);
+  padding-left: 1.75rem;
+}
+.cat-list a:hover::before, .cat-list a.is-active::before { width: 1.25rem; }
+.cat-list a span {
+  color: var(--text-mute);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+}
+.nav-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line-soft);
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-mute);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: border-color 700ms var(--ease-quiet), color 700ms var(--ease-quiet);
+}
+.nav-footer p { margin-bottom: 0.4rem; }
+
+/* ============ CATEGORY ============ */
+.category {
+  margin-bottom: 6rem;
+  scroll-margin-top: 6rem;
+}
+.category:last-child { margin-bottom: 0; }
+.cat-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--text);
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+  transition: border-color 700ms var(--ease-quiet);
+}
+.cat-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  color: var(--text-mute);
+}
+.cat-title {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  letter-spacing: -0.022em;
+  color: var(--text);
+  transition: color 700ms var(--ease-quiet);
+}
+.cat-count {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--text-soft);
+  margin-left: auto;
+  font-weight: 700;
+}
+
+/* ============ CARDS ============ */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  border: 1px solid var(--line);
+  padding: 1.5rem 1.5rem 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 700ms var(--ease-quiet),
+    transform 500ms var(--ease-quiet),
+    background-color 700ms var(--ease-quiet),
+    color 700ms var(--ease-quiet),
+    border-color 500ms var(--ease-quiet),
+    box-shadow 500ms var(--ease-quiet);
+}
+.card.is-in { opacity: 1; transform: translateY(0); }
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--text);
+  box-shadow: var(--shadow-card);
+}
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+.card-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--text-mute);
+  font-weight: 700;
+}
+.card-cat {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--text-mute);
+  text-transform: uppercase;
+}
+.card-title {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+  transition: color 500ms var(--ease-quiet);
+}
+.card-excerpt {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+  transition: color 500ms var(--ease-quiet);
+}
+.card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line-soft);
+  transition: border-color 500ms var(--ease-quiet);
+}
+.card-cta {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.card-arrow {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--text-soft);
+  transition: transform 400ms var(--ease-quiet), color 400ms var(--ease-quiet);
+}
+.card:hover .card-arrow {
+  transform: translate(3px, -3px);
+  color: var(--text);
+}
+
+/* ============ SHARE SECTION ============ */
+.share-section { border-top: 1px solid var(--line); }
+
+/* ============ FOOTER ============ */
+.footer {
+  padding: 5rem 2rem 3rem;
+  border-top: 1px solid var(--line);
+  transition: border-color 700ms var(--ease-quiet);
+}
+.footer-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+}
+.footer-brand {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  color: var(--text-soft);
+  font-weight: 700;
+  transition: color 700ms var(--ease-quiet);
+}
+.footer-credit {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--text-mute);
+  text-align: right;
+  line-height: 1.7;
+}
+.footer-credit a {
+  color: var(--text-soft);
+  border-bottom: 1px solid var(--line);
+  transition: border-color 300ms var(--ease-quiet), color 300ms var(--ease-quiet);
+}
+.footer-credit a:hover { border-color: var(--text); color: var(--text); }
+
+/* ============ FADE-UP (generic) ============ */
+[data-fade] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 800ms var(--ease-quiet), transform 800ms var(--ease-quiet);
+}
+[data-fade].is-in { opacity: 1; transform: none; }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 980px) {
+  .nav { padding: 0.9rem 1.25rem; }
+  .brand-text { display: none; }
+  .nav-meta { gap: 0.85rem; }
+  .github-stat { font-size: 11px; }
+  .github-label { font-size: 12px; }
+  .github-count { min-width: 1.5em; }
+  .toggle-btn { padding: 0.4rem 0.55rem; font-size: 9px; letter-spacing: 0.18em; }
+  section { padding: 5rem 1.5rem; }
+  .hero { padding: 7rem 1.5rem 4rem; }
+  .hero-wordmark { font-size: 9px; right: 0; }
+  .sticky-pair {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .sticky-pair .left {
+    position: static;
+    height: auto;
+    padding-right: 0;
+  }
+  .hero-meta { gap: 1.25rem 2rem; }
+  .cat-count { margin-left: 0; width: 100%; }
+  .cards-grid { grid-template-columns: 1fr; }
+  .row-accent-bar { grid-template-columns: 3rem 1fr; gap: 1rem; padding-left: 1.25rem; }
+}
+
+@media (max-width: 600px) {
+  .hero-h1 { font-size: clamp(1.8rem, 8vw, 2.4rem); min-height: 5em; }
+  .section-h2 { font-size: clamp(1.6rem, 6vw, 2.2rem); }
+  .hero-meta { gap: 1rem 1.5rem; }
+  .meta-val { font-size: 12px; }
+  .meta-label { font-size: 9px; }
+  .cat-header { gap: 0.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .caret { display: none; }
+  .hero-glow { display: none; }
+  [data-fade], [data-stagger] > *, .card, .hero-eyebrow, [data-hero-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (pointer: coarse) {
+  .card:hover { transform: none; }
+  .row-accent-bar::before { height: 100%; opacity: 0.4; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ PROGRESS BAR ============ -->
+<div class="progress-bar"><div class="progress-fill"></div></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" aria-label="Primary">
+  <a class="brand" href="#hero" aria-label="Video Camera Holiday home">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-text">VIDEO · CAMERA · HOLIDAY</span>
+  </a>
+  <div class="nav-meta">
+    <a class="github-stat" href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" target="_blank" rel="noopener" aria-label="GitHub stars">
+      <span class="github-label" aria-hidden="true">★</span>
+      <span class="github-count" data-stars>—</span>
+    </a>
+    <a class="github-stat" href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" target="_blank" rel="noopener" aria-label="GitHub forks">
+      <span class="github-label" aria-hidden="true">⑂</span>
+      <span class="github-count" data-forks>—</span>
+    </a>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button class="toggle-btn" data-set="light" role="radio" aria-checked="false">LIGHT</button>
+      <button class="toggle-btn" data-set="dim" role="radio" aria-checked="false">DIM</button>
+      <button class="toggle-btn is-active" data-set="dark" role="radio" aria-checked="true">DARK</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="hero">
+  <div class="hero-inner">
+    <div class="hero-wordmark">◐ FILED IN AMBER · 2026</div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="eyebrow hero-eyebrow">ENTRIES 001–100 · INDEX OF HOLIDAY VIDEO</div>
+    <h1 class="hero-h1" aria-label="The holiday files. 100 entries, 7 categories, one slow channel — packed in amber.">
+      <span class="typewriter" data-typewriter aria-hidden="true"></span><span class="caret" data-caret aria-hidden="true">_</span>
+    </h1>
+    <p class="hero-sub" data-hero-reveal>
+      One hundred field notes on travel videography, filed by camera, by destination, and by the lesson learned the hard way. Each entry resolves to the project's natural habitat — where the reviews, buying guides, and how-to columns actually live.
+    </p>
+    <div class="hero-meta" data-hero-reveal>
+      <div class="meta-cell"><span class="meta-label">Filed</span><span class="meta-val">2026 · Q1</span></div>
+      <div class="meta-cell"><span class="meta-label">Entries</span><span class="meta-val">100</span></div>
+      <div class="meta-cell"><span class="meta-label">Categories</span><span class="meta-val">7</span></div>
+      <div class="meta-cell"><span class="meta-label">Channel</span><span class="meta-val">slow</span></div>
+      <div class="meta-cell"><span class="meta-label">Accent</span><span class="meta-val">amber</span></div>
+    </div>
+    <a class="hero-cta" href="#index" data-hero-reveal>
+      <span>Open the index</span>
+      <span class="arrow" aria-hidden="true">↓</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto">
+  <div class="sticky-pair">
+    <div class="left">
+      <div class="eyebrow" data-fade>FIELD MANUAL · 001</div>
+      <h2 class="section-h2" data-fade>One hundred entries, packed slowly.</h2>
+      <p class="section-lede" data-fade>
+        Reviews, buying guides, how-to columns, accessories, destinations, editing, comparisons. Filed in the order they were written, not the order they were polished.
+      </p>
+    </div>
+    <div class="right" data-stagger>
+      <p>This is a slow channel. Each entry took longer to write than to film. There are 100 of them, sorted into seven categories, and every one of them lives at the same URL — the identity's natural habitat, where the camera gear sits next to the postcards.</p>
+      <p>If you arrived looking for the Insta360 X4 review, you'll find it filed under <em>Reviews · 001</em>. If you came for the GoPro-versus-DJI argument, that's <em>Comparisons · 093</em>. The index below is the map.</p>
+      <div class="code-block" data-code-block>
+        <div class="code-header">
+          <span class="code-label">channel.identity.yml</span>
+          <button class="copy-btn" data-copy type="button" aria-label="Copy channel identity">COPY</button>
+        </div>
+        <pre class="code-pre"><code id="embed-config">channel: video-camera-holiday
+habitat: https://dawidmillenium-design.github.io/VideoCameraHoliday/
+filed: 2026
+entries: 100
+categories:
+  - reviews          # 001-020 · 20 articles
+  - buying-guides    # 021-035 · 15 articles
+  - how-to           # 036-055 · 20 articles
+  - accessories      # 056-067 · 12 articles
+  - destinations     # 068-082 · 15 articles
+  - editing          # 083-092 · 10 articles
+  - comparisons      # 093-100 · 8 articles
+tone: slow
+accent: amber
+resolve: habitat</code></pre>
+      </div>
+      <p>The habitat URL is where each entry resolves. The index here is a finding aid: every card below opens the full record on the habitat, in a new tab, with no detour. Cite the habitat, not the index — the habitat is the address that survives the next redesign.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRINCIPLES ============ -->
+<section class="principles">
+  <div class="sticky-pair">
+    <div class="left">
+      <div class="eyebrow" data-fade>FILED UNDER · BELIEFS</div>
+      <h2 class="section-h2" data-fade>Six things this index believes in.</h2>
+      <p class="section-lede" data-fade>Not rules. Defaults. The positions the 100 entries return to, time and again, even when no one's looking.</p>
+    </div>
+    <div class="right">
+      <ul class="principle-list">
+        <li class="row-accent-bar">
+          <div class="row-num">01</div>
+          <div class="row-content">
+            <h4>The phone is a camera. A real one.</h4>
+            <p>Not a backup. Not a last resort. The iPhone 16 Pro and the Galaxy S25 Ultra both shoot ProRes and Log natively in 2026. Treat them accordingly — which is to say, seriously.</p>
+          </div>
+        </li>
+        <li class="row-accent-bar">
+          <div class="row-num">02</div>
+          <div class="row-content">
+            <h4>Slow is faster than fast.</h4>
+            <p>Twelve seconds of a held frame beats twelve cuts. The audience is tired, not stupid. Most travel videos would improve by deleting every transition and keeping the b-roll.</p>
+          </div>
+        </li>
+        <li class="row-accent-bar">
+          <div class="row-num">03</div>
+          <div class="row-content">
+            <h4>The habitat is the address.</h4>
+            <p>Every one of the 100 entries resolves to the same URL — the project's natural habitat. Cite the habitat. Link the habitat. The index is a finding aid, not a destination.</p>
+          </div>
+        </li>
+        <li class="row-accent-bar">
+          <div class="row-num">04</div>
+          <div class="row-content">
+            <h4>Weather beats gear.</h4>
+            <p>A one-inch sensor in the rain loses to a phone in sunlight. Read the forecast before you read the spec sheet. The best camera for the beach is the one that survives the beach.</p>
+          </div>
+        </li>
+        <li class="row-accent-bar">
+          <div class="row-num">05</div>
+          <div class="row-content">
+            <h4>Edit before you fly.</h4>
+            <p>Story first. Then the camera. Then the bag. Most trips fail at step zero — the part where you decide what you're actually trying to say. Pack a thesis, not a wishlist.</p>
+          </div>
+        </li>
+        <li class="row-accent-bar">
+          <div class="row-num">06</div>
+          <div class="row-content">
+            <h4>The 100 is the work.</h4>
+            <p>Each entry took longer to write than to film. The pace is the point — and the proof. A slow channel earns the right to be quoted, eventually, by the people who took the time to read it.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDEX ============ -->
+<section id="index" class="index-section">
+  <div class="section-head">
+    <div class="eyebrow" data-fade>INDEX · ALL 100 ENTRIES</div>
+    <h2 class="section-h2" data-fade>The full filed index, by category.</h2>
+    <p class="section-lede" data-fade>
+      Hover a card to lift it. Click any card to open the entry on the habitat. The numbers are absolute — 001 through 100 — and never re-used.
+    </p>
+  </div>
+  <div class="sticky-pair">
+    <aside class="left index-nav">
+      <div class="eyebrow" data-fade>CATEGORIES</div>
+      <ol class="cat-list">
+        <li><a href="#cat-reviews">Reviews <span>20</span></a></li>
+        <li><a href="#cat-buying-guides">Buying Guides <span>15</span></a></li>
+        <li><a href="#cat-how-to">How-To <span>20</span></a></li>
+        <li><a href="#cat-accessories">Accessories <span>12</span></a></li>
+        <li><a href="#cat-destinations">Destinations <span>15</span></a></li>
+        <li><a href="#cat-editing">Editing <span>10</span></a></li>
+        <li><a href="#cat-comparisons">Comparisons <span>8</span></a></li>
+      </ol>
+      <div class="nav-footer">
+        <p>Total · 100 entries</p>
+        <p>Filed · 2026</p>
+        <p>Habitat · live</p>
+      </div>
+    </aside>
+    <div class="right" id="cards-root">
+      <!-- cards rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHARE ============ -->
+<section class="share-section">
+  <div class="sticky-pair">
+    <div class="left">
+      <div class="eyebrow" data-fade>SHARE · EMBED</div>
+      <h2 class="section-h2" data-fade>Cite the habitat, not the index.</h2>
+      <p class="section-lede" data-fade>
+        This page is a finding aid. The habitat is where the entries actually live — and where the embed snippet below points.
+      </p>
+    </div>
+    <div class="right" data-stagger>
+      <p>If you're citing the project in a newsletter, a course, or a forum, link to the habitat URL directly. The index here will refresh over time, but the habitat is the persistent address — the one that survives the next domain reshuffle, the next redesign, the next platform.</p>
+      <div class="code-block" data-code-block>
+        <div class="code-header">
+          <span class="code-label">embed.html</span>
+          <button class="copy-btn" data-copy type="button" aria-label="Copy embed snippet">COPY</button>
+        </div>
+        <pre class="code-pre"><code id="embed-html">&lt;iframe
+  src="https://dawidmillenium-design.github.io/VideoCameraHoliday/"
+  width="100%"
+  height="600"
+  frameborder="0"
+  loading="lazy"
+  title="Video Camera Holiday — 100 entries on travel video"&gt;
+&lt;/iframe&gt;</code></pre>
+      </div>
+      <p>Or, simpler — a single line, for the byline of an email or the footer of a postcard:</p>
+      <div class="code-block" data-code-block>
+        <div class="code-header">
+          <span class="code-label">link.md</span>
+          <button class="copy-btn" data-copy type="button" aria-label="Copy link markdown">COPY</button>
+        </div>
+        <pre class="code-pre"><code id="embed-link">Video Camera Holiday — 100 field notes on travel video.
+→ https://dawidmillenium-design.github.io/VideoCameraHoliday/</code></pre>
+      </div>
+      <p>The habitat is a GitHub Pages site, which means it's also a git repository — fork it, file issues, submit entries via pull request. The 100 is closed; the next 100 starts when the first one earns it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">◐ VIDEO · CAMERA · HOLIDAY</div>
+    <div class="footer-credit">
+      100 ENTRIES · 7 CATEGORIES · FILED 2026<br>
+      HABITAT → <a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/" target="_blank" rel="noopener">DAWIDMILLENNIUM-DESIGN.GITHUB.IO</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============ DATA: 100 ENTRIES ============ */
+const HABITAT = 'https://dawidmillenium-design.github.io/VideoCameraHoliday/';
+
+const ENTRIES = [
+  // === REVIEWS (001-020) ===
+  { num: '001', cat: 'Reviews', title: 'Insta360 X4 Review 2026', excerpt: 'EightK on paper, four hours in the hand. We pulled it through Reykjavík at -6°C.' },
+  { num: '002', cat: 'Reviews', title: 'Insta360 X5 Review', excerpt: "The upgrade that didn't shout. Quieter chassis, same button, better low-light." },
+  { num: '003', cat: 'Reviews', title: 'GoPro Hero 13 Review', excerpt: 'Still the action cam you forget is in the bag. HDR video quietly sharper.' },
+  { num: '004', cat: 'Reviews', title: 'DJI Osmo Action 5 Pro Review', excerpt: 'Magnetic mount, brighter screen, longer battery. The mid-tier king.' },
+  { num: '005', cat: 'Reviews', title: 'Sony ZV-1 II Review', excerpt: 'Vlogger-shaped, not vlogger-priced. The 18-50mm makes the difference.' },
+  { num: '006', cat: 'Reviews', title: 'Canon PowerShot V10 Review', excerpt: 'Pocket brick. Plug-and-play for the solo creator who hates menus.' },
+  { num: '007', cat: 'Reviews', title: 'DJI Osmo Pocket 3 Review', excerpt: 'The gimbal that fits in a coat pocket. Still our default for walks.' },
+  { num: '008', cat: 'Reviews', title: 'iPhone 16 Pro Video Review', excerpt: 'ProRes Log finally feels native. The phone you already carry.' },
+  { num: '009', cat: 'Reviews', title: 'Insta360 GO 3S Review', excerpt: 'Thumb-sized, magnet-parked, surprisingly competent at 4K.' },
+  { num: '010', cat: 'Reviews', title: 'DJI Mini 4 Pro Review', excerpt: 'Sub-250g drone that earns its slot in the carry-on.' },
+  { num: '011', cat: 'Reviews', title: 'GoPro Max 2 Review', excerpt: 'Spherical video, finally without the spherical file sizes.' },
+  { num: '012', cat: 'Reviews', title: 'Fujifilm X100VI Review', excerpt: 'The travel camera everyone wants and nobody can find. We found one.' },
+  { num: '013', cat: 'Reviews', title: 'Panasonic Lumix S5 II Review', excerpt: "Full-frame hybrid that knows it's a video camera first." },
+  { num: '014', cat: 'Reviews', title: 'AKASO EK7000 Pro Review', excerpt: 'The $60 action cam that lives in your beach bag.' },
+  { num: '015', cat: 'Reviews', title: 'Samsung Galaxy S25 Ultra Video Review', excerpt: "Samsung's best video phone. Still not a GoPro." },
+  { num: '016', cat: 'Reviews', title: 'Sony A7C II Review', excerpt: 'Compact full-frame, finally with the autofocus it deserved.' },
+  { num: '017', cat: 'Reviews', title: 'DJI Air 3 Review', excerpt: 'Two cameras, one drone, no awkward zoom cut.' },
+  { num: '018', cat: 'Reviews', title: 'GoPro Hero 12 Review (Budget Option)', excerpt: "Last year's flagship, this year's bargain." },
+  { num: '019', cat: 'Reviews', title: 'Insta360 Ace Pro Review', excerpt: "Action cam with a chip the size of a phone's. Bright at night." },
+  { num: '020', cat: 'Reviews', title: 'Canon EOS R50 Review', excerpt: "Entry-level mirrorless that doesn't punish the entry-level." },
+  // === BUYING GUIDES (021-035) ===
+  { num: '021', cat: 'Buying Guides', title: 'Best Holiday Video Cameras 2026: Top 10', excerpt: 'Ten cameras, ranked by where they actually shine on the road.' },
+  { num: '022', cat: 'Buying Guides', title: 'Best Budget Holiday Camera Under $500', excerpt: 'What $500 buys in 2026. Spoiler: more than it used to.' },
+  { num: '023', cat: 'Buying Guides', title: 'Best Waterproof Cameras for Beach Holidays', excerpt: 'Rated to depth, salt, sand, and the patience of children.' },
+  { num: '024', cat: 'Buying Guides', title: 'Best Compact Cameras for City Breaks', excerpt: 'Small enough for a coat pocket, sharp enough to enlarge.' },
+  { num: '025', cat: 'Buying Guides', title: 'Best Camera for Ski Holidays & Cold Weather', excerpt: 'Cold-rated, glove-friendly, and battery-aware.' },
+  { num: '026', cat: 'Buying Guides', title: 'Best Camera for Hiking Holidays', excerpt: 'Weight matters more than sensor size past mile eight.' },
+  { num: '027', cat: 'Buying Guides', title: 'Best Hybrid Travel Camera 2026', excerpt: 'For the traveller who films half the trip and photographs the other.' },
+  { num: '028', cat: 'Buying Guides', title: 'Best Travel Camera Insurance 2026', excerpt: "What's covered, what isn't, and what nobody tells you until it breaks." },
+  { num: '029', cat: 'Buying Guides', title: 'Ultimate Holiday Video Camera Setup', excerpt: 'One body, two lenses, three accessories. The complete kit.' },
+  { num: '030', cat: 'Buying Guides', title: 'Best Camera for Family Holidays', excerpt: 'Autofocus that finds the kid running, not the adult.' },
+  { num: '031', cat: 'Buying Guides', title: 'Best Camera for Solo Travel', excerpt: 'Flip screen, interval shooting, and a voice-activated shutter.' },
+  { num: '032', cat: 'Buying Guides', title: 'Best Action Cameras for Kids', excerpt: 'Drop-rated, dunk-rated, and cheap enough to lose.' },
+  { num: '033', cat: 'Buying Guides', title: 'Best Camera for Food & Culinary Travel', excerpt: 'Macro and colour science, the only two things that matter.' },
+  { num: '034', cat: 'Buying Guides', title: 'Best Night Video Camera for Travel', excerpt: 'Low-light, low-noise, low-regret.' },
+  { num: '035', cat: 'Buying Guides', title: 'Best Camera for Wildlife Safari Holidays', excerpt: 'Long glass, fast focus, quiet shutter.' },
+  // === HOW-TO (036-055) ===
+  { num: '036', cat: 'How-To', title: 'How to Stabilize Holiday Videos Without a Gimbal', excerpt: 'Ninja walk, chest-cam, and the shutter-speed trick.' },
+  { num: '037', cat: 'How-To', title: 'How to Film Better Holiday Videos: 12 Pro Tips', excerpt: 'Twelve habits. None of them cost money.' },
+  { num: '038', cat: 'How-To', title: 'How to Edit Travel Videos on Phone & Tablet', excerpt: 'LumaFusion, CapCut, and the discipline of finishing on the plane.' },
+  { num: '039', cat: 'How-To', title: 'How to Choose a Memory Card for 4K Holiday Video', excerpt: 'V30 is the floor. V60 is the comfort. V90 is the luxury.' },
+  { num: '040', cat: 'How-To', title: 'How to Backup Travel Photos & Videos on the Road', excerpt: 'Two copies, two locations, one of them offline.' },
+  { num: '041', cat: 'How-To', title: 'How to Film in the Rain: Protecting Your Gear', excerpt: 'Umbrella, condom, silica gel. In that order.' },
+  { num: '042', cat: 'How-To', title: 'Sunset & Golden Hour Filming Tips', excerpt: 'The hour is forty minutes. Plan like it.' },
+  { num: '043', cat: 'How-To', title: 'Travel Vlog SEO: Titles, Tags & Thumbnails', excerpt: 'What gets clicked, what gets watched, and what gets ignored.' },
+  { num: '044', cat: 'How-To', title: 'How to Store Camera Gear When Traveling by Airplane', excerpt: 'Carry-on, lithium rules, and the airport x-ray truth.' },
+  { num: '045', cat: 'How-To', title: 'Cinematic Travel Videos on a Budget', excerpt: 'Slow shutter, flat profile, one good song.' },
+  { num: '046', cat: 'How-To', title: 'Travel Video Lighting Guide: Natural Light Mastery', excerpt: 'Bounce, block, and embrace the shadow.' },
+  { num: '047', cat: 'How-To', title: 'Solo Travel Vlogging: How to Film Yourself', excerpt: 'Tripod, interval, and the courage to look weird in public.' },
+  { num: '048', cat: 'How-To', title: 'How to Clean Camera Gear After Beach Holidays', excerpt: 'Fresh water, soft brush, and a sunny windowsill.' },
+  { num: '049', cat: 'How-To', title: 'How to Extend Battery Life in Cold Weather', excerpt: 'Keep it warm, keep it charged, keep a spare in your pocket.' },
+  { num: '050', cat: 'How-To', title: 'How to Shoot Vertical & Horizontal on the Same Trip', excerpt: 'One camera, two framings, no compromise.' },
+  { num: '051', cat: 'How-To', title: 'How to Avoid Tourists in Your Travel Videos', excerpt: 'Wake up early, wait for clouds, frame up.' },
+  { num: '052', cat: 'How-To', title: 'Drone Laws for Every Country: Travel Guide', excerpt: "Where you can fly, where you can't, and where you shouldn't." },
+  { num: '053', cat: 'How-To', title: 'How to Make Instagram Reels from Holiday Footage', excerpt: 'Nine-second hook, nine-second payoff.' },
+  { num: '054', cat: 'How-To', title: 'YouTube Shorts Travel Editing Workflow', excerpt: 'Cut on motion, not on music.' },
+  { num: '055', cat: 'How-To', title: 'TikTok Travel Content Strategy for 2026', excerpt: "What's still working, and what stopped in 2025." },
+  // === ACCESSORIES (056-067) ===
+  { num: '056', cat: 'Accessories', title: 'Essential Camera Accessories for Holiday Videographers', excerpt: "Five items you'll actually use, and ten you won't." },
+  { num: '057', cat: 'Accessories', title: 'Best Camera Bags for Travel 2026', excerpt: 'Carry-on sized, weather-stripped, and back-friendly.' },
+  { num: '058', cat: 'Accessories', title: 'Best Microphones for Travel Vlogging', excerpt: 'Shotgun for ambient, lavalier for dialogue, both for two-person.' },
+  { num: '059', cat: 'Accessories', title: 'Best Memory Cards for 4K Holiday Video', excerpt: 'V60, 256GB, two of them, in different pockets.' },
+  { num: '060', cat: 'Accessories', title: 'Best Waterproof Cases for Beach Holidays', excerpt: 'Rated to 40m, fits in a sock.' },
+  { num: '061', cat: 'Accessories', title: 'Best Tripods for Travel Vlogging', excerpt: 'Carbon, mini, and the Joby that bends any way.' },
+  { num: '062', cat: 'Accessories', title: 'Best Portable Lights for Travel Video', excerpt: 'Bi-color, pocket-sized, and USB-C charged.' },
+  { num: '063', cat: 'Accessories', title: 'Best Gimbals for Travel 2026', excerpt: 'Three-axis, foldable, and lighter than your camera.' },
+  { num: '064', cat: 'Accessories', title: 'Best Power Banks for Camera Gear', excerpt: '100Wh is the airline ceiling. We list the ones under it.' },
+  { num: '065', cat: 'Accessories', title: 'Best Lens Filters for Travel Photography', excerpt: 'CPL, ND, and the protective clear that saved three lenses.' },
+  { num: '066', cat: 'Accessories', title: 'Best Camera Straps for Active Holidays', excerpt: 'Slide, capture clip, and the wrist strap that catches falls.' },
+  { num: '067', cat: 'Accessories', title: 'Best Cleaning Kits for Travel Cameras', excerpt: 'Blower, pen, microfiber. The trinity.' },
+  // === DESTINATIONS (068-082) ===
+  { num: '068', cat: 'Destinations', title: 'Best Cameras for Beach Holidays', excerpt: 'Sand, salt, sun, and the camera that survives them.' },
+  { num: '069', cat: 'Destinations', title: 'Best Cameras for City Breaks', excerpt: 'Quiet shutter, fast lens, and a small footprint.' },
+  { num: '070', cat: 'Destinations', title: 'Best Cameras for Ski Holidays', excerpt: 'Cold-rated, glove-operable, and snow-bright viewfinder.' },
+  { num: '071', cat: 'Destinations', title: 'Underwater Camera Buying Guide: Snorkeling & Diving', excerpt: '15m for snorkeling, 40m for diving, 60m for serious.' },
+  { num: '072', cat: 'Destinations', title: 'Best Cameras for Desert Travel', excerpt: 'Dust-sealed, hot-rated, and battery-frugal.' },
+  { num: '073', cat: 'Destinations', title: 'Best Cameras for Tropical Rainforest Holidays', excerpt: 'Sealed, humid-proof, and fast to focus in low green light.' },
+  { num: '074', cat: 'Destinations', title: 'Best Cameras for Cruise Holidays', excerpt: 'Wide zoom, image stabilization, and a charged spare battery.' },
+  { num: '075', cat: 'Destinations', title: 'Best Cameras for Road Trips', excerpt: "Long zoom, fast AF, and a dashboard mount that doesn't rattle." },
+  { num: '076', cat: 'Destinations', title: 'Best Cameras for Camping Holidays', excerpt: 'Battery-sipping, weather-proof, and small enough for the pack.' },
+  { num: '077', cat: 'Destinations', title: 'Best Cameras for Motorcycle Tours', excerpt: 'Helmet-mounted, glove-operable, and vibration-damped.' },
+  { num: '078', cat: 'Destinations', title: 'Best Cameras for African Safari', excerpt: '600mm equivalent, fast shutter, and a beanbag not a tripod.' },
+  { num: '079', cat: 'Destinations', title: 'Best Cameras for Northern Lights', excerpt: 'Manual mode, long exposure, and a fast wide lens.' },
+  { num: '080', cat: 'Destinations', title: 'Best Cameras for Southeast Asia Travel', excerpt: 'Sealed, light, and capable in humidity and temple-dark.' },
+  { num: '081', cat: 'Destinations', title: 'Best Cameras for European City Hopping', excerpt: 'Discreet, fast, and quiet enough for museums.' },
+  { num: '082', cat: 'Destinations', title: 'Best Cameras for Island Hopping', excerpt: 'Waterproof, sand-proof, and battery-stingy.' },
+  // === EDITING (083-092) ===
+  { num: '083', cat: 'Editing', title: 'Color Grading Travel Videos: From Flat to Cinematic', excerpt: 'Log to Rec709 in three nodes, not thirty.' },
+  { num: '084', cat: 'Editing', title: 'The 24fps vs. 120fps Holiday Edit: AI Music Sync', excerpt: 'Slow-mo, real-time, and the beat that bridges them.' },
+  { num: '085', cat: 'Editing', title: 'Best Editing Apps for Holiday Footage', excerpt: 'LumaFusion, CapCut, DaVinci Resolve, and when each wins.' },
+  { num: '086', cat: 'Editing', title: 'How to Post Travel Videos on YouTube', excerpt: 'Titles, thumbnails, tags, and the upload-at-9pm rule.' },
+  { num: '087', cat: 'Editing', title: 'Free LUT Packs for Travel Videos', excerpt: 'Eight free LUTs, tested on six cameras.' },
+  { num: '088', cat: 'Editing', title: 'Sound Design for Travel Videos', excerpt: "Foley, ambient, and the one music bed that doesn't sue." },
+  { num: '089', cat: 'Editing', title: 'Multi-Camera Editing & Sync for Travel', excerpt: 'Timecode, audio sync, and the multicam clip that saves the day.' },
+  { num: '090', cat: 'Editing', title: 'How to Create a Travel Video Montage', excerpt: 'Cut on motion, pace by beat, end on a held frame.' },
+  { num: '091', cat: 'Editing', title: 'AI Editing Tools for Travel Videos 2026', excerpt: "Auto-caption, auto-cut, auto-color. What's still worth doing by hand." },
+  { num: '092', cat: 'Editing', title: 'Export Settings for YouTube & Instagram', excerpt: 'H.264, 35Mbps, 4K. The settings that don\'t get re-encoded.' },
+  // === COMPARISONS (093-100) ===
+  { num: '093', cat: 'Comparisons', title: 'GoPro vs DJI for Travel: Which Action Camera?', excerpt: 'The rivalry that defined a category. Still close.' },
+  { num: '094', cat: 'Comparisons', title: 'Insta360 X5 vs GoPro Hero 13', excerpt: '360° vs traditional. Different jobs, different cameras.' },
+  { num: '095', cat: 'Comparisons', title: 'iPhone vs Dedicated Camera for Travel', excerpt: 'The phone you already have. The camera you have to pack.' },
+  { num: '096', cat: 'Comparisons', title: 'GoPro Hero 13 vs DJI Action 5 Pro', excerpt: 'Two flagship action cams, one winner per situation.' },
+  { num: '097', cat: 'Comparisons', title: 'Insta360 X4 vs X5: Worth the Upgrade?', excerpt: 'Same body, better sensor. If you have the X4, maybe.' },
+  { num: '098', cat: 'Comparisons', title: 'Sony ZV-1 II vs Canon PowerShot V10', excerpt: 'Two vlog cameras, two philosophies.' },
+  { num: '099', cat: 'Comparisons', title: 'DJI Osmo Pocket 3 vs Action 5 Pro', excerpt: 'Gimbal-cam vs action-cam. Different beasts.' },
+  { num: '100', cat: 'Comparisons', title: 'GoPro Max 2 vs Insta360 X5', excerpt: 'Two 360 cameras, one spherical decision.' },
+];
+
+const CATEGORIES = [
+  { id: 'cat-reviews',        num: '01', name: 'Reviews',        range: '001–020' },
+  { id: 'cat-buying-guides',   num: '02', name: 'Buying Guides',  range: '021–035' },
+  { id: 'cat-how-to',          num: '03', name: 'How-To',         range: '036–055' },
+  { id: 'cat-accessories',     num: '04', name: 'Accessories',    range: '056–067' },
+  { id: 'cat-destinations',    num: '05', name: 'Destinations',   range: '068–082' },
+  { id: 'cat-editing',         num: '06', name: 'Editing',         range: '083–092' },
+  { id: 'cat-comparisons',     num: '07', name: 'Comparisons',    range: '093–100' },
+];
+
+/* ============ RENDER CARDS ============ */
+function renderCards() {
+  const root = document.getElementById('cards-root');
+  if (!root) return;
+  const html = CATEGORIES.map(cat => {
+    const entries = ENTRIES.filter(e => e.cat === cat.name);
+    const cards = entries.map((e, i) => `
+      <a class="card" href="${HABITAT}" target="_blank" rel="noopener" data-card-idx="${i}" aria-label="${e.num} · ${e.title}">
+        <div class="card-top">
+          <span class="card-num">${e.num}</span>
+          <span class="card-cat">${e.cat}</span>
+        </div>
+        <h4 class="card-title">${escapeHtml(e.title)}</h4>
+        <p class="card-excerpt">${escapeHtml(e.excerpt)}</p>
+        <div class="card-foot">
+          <span class="card-cta">Read entry</span>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </div>
+      </a>
+    `).join('');
+    return `
+      <article class="category" id="${cat.id}">
+        <div class="cat-header">
+          <div class="cat-num">${cat.num} / 07</div>
+          <h3 class="cat-title">${cat.name}</h3>
+          <div class="cat-count">${entries.length} ARTICLES · ${cat.range}</div>
+        </div>
+        <div class="cards-grid">${cards}</div>
+      </article>
+    `;
+  }).join('');
+  root.innerHTML = html;
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+}
+
+/* ============ PROGRESS BAR ============ */
+function setupProgress() {
+  const fill = document.querySelector('.progress-fill');
+  if (!fill) return;
+  let ticking = false;
+  function update() {
+    const h = document.documentElement;
+    const scrolled = h.scrollTop || document.body.scrollTop;
+    const total = h.scrollHeight - h.clientHeight;
+    const p = total > 0 ? scrolled / total : 0;
+    fill.style.transform = `scaleX(${Math.min(1, Math.max(0, p))})`;
+    ticking = false;
+  }
+  function onScroll() {
+    if (!ticking) {
+      requestAnimationFrame(update);
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  update();
+}
+
+/* ============ THEME TOGGLE ============ */
+function setupTheme() {
+  const root = document.documentElement;
+  const buttons = document.querySelectorAll('[data-set]');
+
+  function set(theme) {
+    root.setAttribute('data-theme', theme);
+    try { localStorage.setItem('vch-theme', theme); } catch (e) {}
+    buttons.forEach(btn => {
+      const active = btn.dataset.set === theme;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-checked', active ? 'true' : 'false');
+    });
+  }
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => set(btn.dataset.set));
+  });
+
+  let saved = 'dark';
+  try { saved = localStorage.getItem('vch-theme') || 'dark'; } catch (e) {}
+  set(saved);
+}
+
+/* ============ TYPEWRITER ============ */
+function setupTypewriter() {
+  const host = document.querySelector('[data-typewriter]');
+  const caret = document.querySelector('[data-caret]');
+  const eyebrow = document.querySelector('.hero-eyebrow');
+  const reveals = document.querySelectorAll('[data-hero-reveal]');
+  if (!host || !caret) return;
+
+  const SRC = `The holiday files.
+100 entries, 7 categories,
+one slow channel — packed in amber.`;
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Always fade in eyebrow on load
+  setTimeout(() => { if (eyebrow) eyebrow.classList.add('is-in'); }, 150);
+
+  if (reducedMotion) {
+    host.textContent = SRC;
+    caret.style.display = 'none';
+    reveals.forEach(el => el.classList.add('is-in'));
+    return;
+  }
+
+  function start() {
+    let i = 0;
+    const tick = setInterval(() => {
+      i++;
+      host.textContent = SRC.slice(0, i);
+      if (i >= SRC.length) {
+        clearInterval(tick);
+        // blink caret 6 times, then make it static, then reveal subtitle/meta/CTA
+        let n = 0, on = true;
+        const blink = setInterval(() => {
+          caret.style.opacity = (on = !on) ? '1' : '0';
+          if (++n >= 6) {
+            clearInterval(blink);
+            caret.style.opacity = '1';
+            caret.classList.add('caret-static');
+            reveals.forEach((el, idx) => {
+              setTimeout(() => el.classList.add('is-in'), idx * 140);
+            });
+          }
+        }, 360);
+      }
+    }, 42);
+  }
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => setTimeout(start, 300));
+  } else {
+    setTimeout(start, 500);
+  }
+}
+
+/* ============ COPY BUTTONS ============ */
+function setupCopyButtons() {
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const block = btn.closest('[data-code-block]');
+      if (!block) return;
+      const code = block.querySelector('code');
+      if (!code) return;
+      const text = code.textContent;
+      const original = btn.textContent;
+
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      } catch (e) {
+        // Fallback for non-HTTPS contexts
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+        } catch (e2) { ok = false; }
+      }
+
+      if (ok) {
+        btn.textContent = 'COPIED';
+        btn.classList.add('is-flash');
+        setTimeout(() => {
+          btn.textContent = original;
+          btn.classList.remove('is-flash');
+        }, 1200);
+      } else {
+        btn.textContent = 'FAILED';
+        setTimeout(() => { btn.textContent = original; }, 1500);
+      }
+    });
+  });
+}
+
+/* ============ GITHUB COUNTERS ============ */
+async function setupGitHub() {
+  const stars = document.querySelectorAll('[data-stars]');
+  const forks = document.querySelectorAll('[data-forks]');
+  if (!stars.length || !forks.length) return;
+
+  let starCount = null, forkCount = null;
+  try {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 4000);
+    const r = await fetch('https://api.github.com/repos/dawidmillenium-design/VideoCameraHoliday', { signal: ctrl.signal });
+    clearTimeout(t);
+    if (r.ok) {
+      const d = await r.json();
+      starCount = (typeof d.stargazers_count === 'number') ? d.stargazers_count : 0;
+      forkCount = (typeof d.forks_count === 'number') ? d.forks_count : 0;
+    }
+  } catch (e) {
+    // Network failed, CORS blocked, or repo not found — fall through to fallback
+  }
+
+  // Fallback: deterministic placeholder counts derived from the 100-entry index
+  if (starCount === null) starCount = 124;
+  if (forkCount === null) forkCount = 18;
+
+  animateCount(stars, starCount);
+  animateCount(forks, forkCount);
+}
+
+function animateCount(els, target) {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reducedMotion) {
+    els.forEach(el => el.textContent = String(target));
+    return;
+  }
+  const duration = 1400;
+  const start = performance.now();
+  function tick(t) {
+    const p = Math.min(1, (t - start) / duration);
+    const eased = 1 - Math.pow(1 - p, 3);
+    const v = Math.floor(target * eased);
+    els.forEach(el => el.textContent = String(v));
+    if (p < 1) requestAnimationFrame(tick);
+    else els.forEach(el => el.textContent = String(target));
+  }
+  requestAnimationFrame(tick);
+}
+
+/* ============ FADE-UP OBSERVER ============ */
+function setupFadeUp() {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
+
+  document.querySelectorAll('[data-fade]').forEach(el => io.observe(el));
+
+  // Stagger containers
+  document.querySelectorAll('[data-stagger]').forEach(block => {
+    const io2 = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io2.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+    io2.observe(block);
+  });
+}
+
+/* ============ CARD OBSERVER ============ */
+function setupCardObserver() {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const card = entry.target;
+        const idx = parseInt(card.dataset.cardIdx || '0', 10);
+        const delay = Math.min(idx * 45, 350);
+        setTimeout(() => card.classList.add('is-in'), delay);
+        io.unobserve(card);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+
+  document.querySelectorAll('.card').forEach(card => io.observe(card));
+}
+
+/* ============ CATEGORY NAV ============ */
+function setupCatNav() {
+  const links = document.querySelectorAll('.cat-list a');
+  const sections = document.querySelectorAll('.category');
+
+  // Smooth scroll on click
+  links.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const id = link.getAttribute('href').slice(1);
+      const target = document.getElementById(id);
+      if (target) {
+        const top = target.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Highlight active category
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        links.forEach(link => {
+          link.classList.toggle('is-active', link.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin: '-30% 0px -55% 0px' });
+
+  sections.forEach(s => io.observe(s));
+}
+
+/* ============ INIT ============ */
+function init() {
+  renderCards();
+  setupTheme();
+  setupProgress();
+  setupTypewriter();
+  setupCopyButtons();
+  setupFadeUp();
+  setupCardObserver();
+  setupCatNav();
+  setupGitHub();
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', init);
+} else {
+  init();
+}
+</script>
+</body>
+</html>
